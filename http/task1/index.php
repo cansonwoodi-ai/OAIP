@@ -13,7 +13,7 @@ if (isset($_GET['name'])) {
 <body>
     <p><?php
     if ($name !== '') {
-        echo 'Привет, ' . htmlspecialchars($name, ENT_QUOTES, 'UTF-8') . '!';
+        echo 'Привет, ' . htmlspecialchars($name) . '!';
     } else {
         echo 'Привет, гость!';
     }

@@ -17,8 +17,7 @@ if (isset($_GET['city'])) {
 <body>
     <?php
     if ($name !== '' && $city !== '') {
-        echo '<p>' . htmlspecialchars($name, ENT_QUOTES, 'UTF-8') . ', ваш город — ';
-        echo htmlspecialchars($city, ENT_QUOTES, 'UTF-8') . '</p>';
+        echo '<p>' . htmlspecialchars($name) . ', ваш город — ' . htmlspecialchars($city) . '</p>';
     } else {
         echo '<p>Заполните имя и город</p>';
         echo '<a href="index.php">Вернуться к форме</a>';
